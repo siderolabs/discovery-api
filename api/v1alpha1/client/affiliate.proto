@@ -17,6 +17,7 @@ message Affiliate {
     string operating_system = 6;
     optional KubeSpan kubespan = 7;
     optional ControlPlane control_plane = 8;
+    optional Topology topology = 9;
 }
 
 // KubeSpan optional configuration.
@@ -51,4 +52,11 @@ message Endpoint {
 // ControlPlane optional configuration.
 message ControlPlane {
     uint32 api_server_port = 1;
+}
+
+// Topology defines the topology of the node in the cluster.
+message Topology {
+    string provider = 1;
+    string region = 2;
+    string zone = 3;
 }
