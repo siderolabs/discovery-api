@@ -3,7 +3,7 @@ module github.com/siderolabs/discovery-api
 go 1.26.4
 
 require (
-	github.com/planetscale/vtprotobuf v0.6.1-0.20260702190614-8ae5a48058df
+	github.com/planetscale/vtprotobuf v0.6.1-0.20261215233036-fc08dde83975
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
